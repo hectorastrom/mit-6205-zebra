@@ -21,7 +21,9 @@ of 0.2 − 4 m. On a staircase at 0.3m we resolve steps down
 to 1mm when averaged over a surface, with about 7mm of
 noise per pixel
 
-Full report: [link](https://drive.google.com/file/d/17j-j6yj_B9TsDqchHdX4fDez4qgv0Wrq/view)
+### Links
+1. [Full Report](https://drive.google.com/file/d/17j-j6yj_B9TsDqchHdX4fDez4qgv0Wrq/view?usp=drive_link)
+2. [Demo Video](https://drive.google.com/file/d/1cBou0qUa1sC26itn9zmDBhzJ1GoI9paT/view?usp=sharing)
 
 <img width="3200" height="1976" alt="capture_fpga_block_downsampled" src="https://github.com/user-attachments/assets/528a6121-9f07-442a-ac89-d81374c45f1d" />
 
