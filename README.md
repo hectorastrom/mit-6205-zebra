@@ -1,0 +1,4 @@
+# Zebra: Striped-Light 3D Capture and Viewing 
+
+## Overview
+Using a simple projector and camera system, we can use Gray-codes to effi ciently obtain scene geometry in the form of a point cloud. Gray-code structured light avoids the need for dedicated depth sensors like LiDAR: the projector displays a known sequence of patterns, alternating bars of light and dark, that assigns every projector column a unique binary code. As the camera captures each pattern, every pixel records a sequence of light and dark readings that identifi es which projector column illuminated it. Because the projector and camera are mounted at a fi xed, known off set, this pixel-to-column correspondence lets us triangulate the depth of every camera pixel. This information can be turned into a point cloud, which can be displayed in 3D using the FPGA over HDMI. The three hardware components to this project are a projector, camera, and HDMI-compatible display.

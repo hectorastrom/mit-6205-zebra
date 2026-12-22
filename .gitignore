@@ -1,0 +1,13 @@
+**.venv
+.vscode
+.DS_Store
+**/obj
+**/__pycache__
+**/_history
+**/sim_build
+**/calibration_outputs/*
+!python/calibration_outputs/calibration_npzs/
+python/calibration_outputs/calibration_npzs/*
+!python/calibration_outputs/calibration_npzs/calibration.npz
+**.out
+**tester/
